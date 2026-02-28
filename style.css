@@ -1,0 +1,202 @@
+@import url('https://fonts.cdnfonts.com/css/pokemon-solid');
+
+                
+
+
+
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Pokemon Solid', sans-serif;
+                                                
+    background-color: black;
+}
+
+
+
+
+
+
+#intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#intro-vid {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    min-width: 100%;
+    min-height: 100%;
+
+}
+
+
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    z-index: 999;
+    background-color:#ffdc41a9;
+    backdrop-filter: blur(10px);
+}
+
+.head-left{
+    display: flex;
+    align-items: center;
+
+}
+
+.head-left img{
+    width: 120px;
+    height: 60px;
+    margin-right: 20px;
+}
+
+.head-left button{
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family:'Pokemon Solid', sans-serif;
+    background-color: rgba(250, 114, 3, 0.507);
+    font-size: 25px;
+    color: white;
+}
+
+.head-left button:hover{
+    opacity: 0.7;
+    background-color: transparent;
+    color: white;
+    box-shadow: 0 0 15px rgba(250, 114, 3, 0.507);
+}
+
+
+.head-right{
+    display:flex;
+
+}
+.head-right a{
+    text-decoration: none;
+    padding-left: 25px;
+    color: white;
+    font-size:25px;
+}
+
+.head-right a:hover{
+    color: orange;
+}
+
+
+
+.hero-vid{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.hero-video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.hero-info{
+    z-index: 1;
+    position: absolute;
+     right: 20px;
+    bottom: 30px;
+}
+
+.logo{
+
+    position: absolute;
+    right: 1500px;
+    bottom: 30px;
+
+}
+
+.logo img{
+    height: 150px;
+}
+
+
+.hero-info h1{
+    font-size: 60px;
+    font-style: normal;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-info p{
+    color: white;
+    max-width: 210px;
+}
+
+
+.hero-info button{
+    background-color: #edff66;
+    border: 2px solid #edff66;
+    padding: 10px 40px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: black;
+    transition: 0.3s;
+}
+
+.hero-info button:hover{
+    background-color: transparent;
+    color: white;
+    box-shadow: 0 0 15px #edff66;
+}
+
+
+
+
+
+
+
+
+
+
+.autoblur{
+    animation: autoblur linear both;
+    animation-timeline: view();
+}
+
+@keyframes autoblur{
+    0%{
+        filter: blur(40px);
+    }
+
+    40%,60%{
+        filter: blur(0);
+        transform: translateY(0px);
+        opacity: 1;
+    }
+
+    100%{
+        filter: blur(40px);
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+}
